@@ -4,7 +4,7 @@
 - Season 2 Games - RedLight GreenLight, Six Legged Pentathlon (Ddakji, Flying Stone, Gonggi, Spinning Top, Jegi), Mingle
 - Season 3 Games - Keys and Knives (Hide n Seek), Jump Rope, Sky Squid Game
 # Credits + Contributors
-- Programming - Just-Artur0
+- Programming - Just-Artur0, ChatGPT, Claude
 - Art - Used Gimp + Photopea, Just-Artur0
 - Images - ADD your own (Use assets.py for all filenames)
 - Music - ADD your own (Use assets.py for all filenames)
