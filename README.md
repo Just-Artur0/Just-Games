@@ -6,8 +6,8 @@
 # Credits + Contributors
 - Programming - Just-Artur0
 - Art - Used Gimp + Photopea, Just-Artur0
-- Images from Netflix, Compressed with https://tinyjpg.com/ and https://tinypng.com/
-- Music - Netflix (Jung Jae-il)
+- Images - ADD your own (Use assets.py for all filenames)
+- Music - ADD your own (Use assets.py for all filenames)
 ### Font attribution
 Game Of Squids by Darrell Flood (Hawtpixel).
 https://www.dafont.com/game-of-squids.font
@@ -22,6 +22,7 @@ Used under the author's stated free-use licence.
 - MOUSELEFTBUTTON - select
 # Running
 - Make sure you have pygame installed (pip install pygame)
+- Make sure all assets are in Images, Music, Fonts (use assets.py for filenames)
 - Open the main.py file
 # Packaging with Pyinstaller
 - Make sure you have pyinstaller installed (pip install pyinstaller)
