@@ -1,17 +1,18 @@
 # Just Games
 - A Squid Game Recreation in Pygame
-- Play on WEB: https://just-artur.itch.io/justgames
 - Season 1 Games - (storymode: Ddakji), RedLight GreenLight, Dalgona, (storymode: Lights Out), Tug-of-War, Marbles, Glass Bridge, Squid Game
 - Season 2 Games - RedLight GreenLight, Six Legged Pentathlon (Ddakji, Flying Stone, Gonggi, Spinning Top, Jegi), Mingle
 - Season 3 Games - Keys and Knives (Hide n Seek), Jump Rope, Sky Squid Game
-- For updates about the game Join the Discord Server (212 members): https://discord.gg/tkrzySghXj
-- All Assets used are from the hit Netflix show Squid Game
-- FAIR USE: *Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use. NO COPYRIGHT INFRINGEMENT INTENDED. All rights belong to their respective owners.
 # Credits + Contributors
 - Programming - Just-Artur0
 - Art - Used Gimp + Photopea, Just-Artur0
 - Images from Netflix, Compressed with https://tinyjpg.com/ and https://tinypng.com/
 - Music - Netflix (Jung Jae-il)
+### Font attribution
+Game Of Squids by Darrell Flood (Hawtpixel).
+https://www.dafont.com/game-of-squids.font
+The font is not included in this repository. Please obtain it from the original author.
+Used under the author's stated free-use licence.
 # Controls
 - LEFT KEY, a - left
 - RIGHT KEY, d - right
